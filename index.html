@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EliteSports World</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f4f4;
+margin:0;
+padding:0;
+}
+
+.navbar{
+padding:15px;
+}
+
+.hero{
+background-image:url("IMG15.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+color:white;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.hero h1,
+.hero p{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:60px;
+font-weight:bold;
+}
+
+.hero p{
+font-size:25px;
+}
+
+section{
+padding:70px 0;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-weight:bold;
+font-size:40px;
+}
+
+.card{
+border:none;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+height:100%;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+height:250px;
+width:100%;
+object-fit:cover;
+}
+
+.card-body{
+text-align:center;
+padding:20px;
+}
+
+.price{
+font-size:24px;
+font-weight:bold;
+color:green;
+}
+
+button{
+width:100%;
+}
+
+#panier{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+#liste li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">
+EliteSports World
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#football">Football</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#basket">Basket</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#tennis">Tennis</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#handball">Handball</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#panierZone">Panier</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<h1>EliteSports World</h1>
+
+<p>
+Football, Basket, Tennis et Handball
+</p>
+
+</div>
+
+<!-- FOOTBALL -->
+
+<section id="football">
+
+<div class="container">
+
+<h2>Football</h2>
+
+<div class="row g-4">
+
+<!-- CRAMPONS -->
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMG1.jpg">
+
+<div class="card-body">
+
+<h5>Predator Elite</h5>
+
+<p>
+Contrôle total du ballon.
+</p>
+
+<p class="price">280€</p>
+
+<button onclick="ajouter('Predator Elite',280)" class="btn btn-dark">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMG2.jpg">
+
+<div class="card-body">
+
+<h5>Mercurial Vapor</h5>
+
+<p>
+Vitesse explosive.
+</p>
+
+<p class="price">290€</p>
+
+<button onclick="ajouter('Mercurial Vapor',290)" class="btn btn-dark">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- MAILLOT -->
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMG16.jpg">
+
+<div class="card-body">
+
+<h5>Maillot PSG</h5>
+
+<p>
+Edition officielle 2026.
+</p>
+
+<p class="price">95€</p>
+
+<button onclick="ajouter('Maillot PSG',95)" class="btn btn-dark">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- GANTS REMIS -->
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMG8.jpg">
+
+<div class="card-body">
+
+<h5>Predator Pro Gloves</h5>
+
+<p>
+Grip professionnel gardien.
+</p>
+
+<p class="price">120€</p>
+
+<button onclick="ajouter('Predator Pro Gloves',120)" class="btn btn-dark">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMG10.jpg">
+
+<div class="card-body">
+
+<h5>InSport Titan</h5>
+
+<p>
+Protection et confort.
+</p>
+
+<p class="price">95€</p>
+
+<button onclick="ajouter('InSport Titan',95)" class="btn btn-dark">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- BASKET -->
+
+<section id="basket">
+
+<div class="container">
+
+<h2>Basket</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="Image1.jpg">
+
+<div class="card-body">
+
+<h5>Ballon Spalding</h5>
+
+<p>
+Ballon officiel NBA.
+</p>
+
+<p class="price">80€</p>
+
+<button onclick="ajouter('Ballon Spalding',80)" class="btn btn-warning">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- MAILLOT BASKET AJOUTÉ -->
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="image2.jpg">
+
+<div class="card-body">
+
+<h5>Maillot Lakers</h5>
+
+<p>
+Edition officielle NBA.
+</p>
+
+<p class="price">110€</p>
+
+<button onclick="ajouter('Maillot Lakers',110)" class="btn btn-warning">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="image3.jpg">
+
+<div class="card-body">
+
+<h5>Maillot Chicago Bulls</h5>
+
+<p>
+Style NBA classique.
+</p>
+
+<p class="price">105€</p>
+
+<button onclick="ajouter('Chicago Bulls',105)" class="btn btn-warning">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="image4.jpg">
+
+<div class="card-body">
+
+<h5>Jordan One Take</h5>
+
+<p>
+Chaussures basket.
+</p>
+
+<p class="price">170€</p>
+
+<button onclick="ajouter('Jordan One Take',170)" class="btn btn-warning">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TENNIS -->
+
+<section id="tennis">
+
+<div class="container">
+
+<h2>Tennis</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMAGE5.jpg">
+
+<div class="card-body">
+
+<h5>Wilson Pro Staff</h5>
+
+<p>
+Raquette professionnelle.
+</p>
+
+<p class="price">220€</p>
+
+<button onclick="ajouter('Wilson Pro Staff',220)" class="btn btn-success">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="Imgg.jpg">
+
+<div class="card-body">
+
+<h5>Babolat Pure Aero</h5>
+
+<p>
+Puissance et précision.
+</p>
+
+<p class="price">240€</p>
+
+<button onclick="ajouter('Babolat Pure Aero',240)" class="btn btn-success">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMGGG.jpg">
+
+<div class="card-body">
+
+<h5>Bonnet Nike Tennis</h5>
+
+<p>
+Style et confort.
+</p>
+
+<p class="price">35€</p>
+
+<button onclick="ajouter('Bonnet Nike',35)" class="btn btn-success">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- HANDBALL -->
+
+<section id="handball">
+
+<div class="container">
+
+<h2>Handball</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="image7.jpg">
+
+<div class="card-body">
+
+<h5>Ballon Select</h5>
+
+<p>
+Ballon officiel handball.
+</p>
+
+<p class="price">75€</p>
+
+<button onclick="ajouter('Ballon Select',75)" class="btn btn-primary">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- MAILLOT HANDBALL AJOUTÉ -->
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMAGE8.jpg">
+
+<div class="card-body">
+
+<h5>Maillot Handball Pro</h5>
+
+<p>
+Maillot professionnel handball.
+</p>
+
+<p class="price">90€</p>
+
+<button onclick="ajouter('Maillot Handball Pro',90)" class="btn btn-primary">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+<!-- CHAUSSURES HANDBALL -->
+
+<div class="col-md-4">
+<div class="card">
+
+<img src="IMAGE9.jpg">
+
+<div class="card-body">
+
+<h5>Adidas Stabil</h5>
+
+<p>
+Adhérence maximale.
+</p>
+
+<p class="price">150€</p>
+
+<button onclick="ajouter('Adidas Stabil',150)" class="btn btn-primary">
+Ajouter
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PANIER TOUT EN BAS -->
+
+<section id="panierZone">
+
+<div class="container">
+
+<h2>Panier</h2>
+
+<div id="panier">
+
+<ul id="liste"></ul>
+
+<h3>
+Total :
+<span id="total">0</span> €
+</h3>
+
+<button onclick="vider()" class="btn btn-danger">
+Vider Panier
+</button>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+EliteSports World © 2026
+</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+let panier = [];
+let total = 0;
+
+function ajouter(nom, prix){
+
+panier.push({nom,prix});
+
+total += prix;
+
+afficher();
+
+}
+
+function afficher(){
+
+let liste = document.getElementById("liste");
+
+liste.innerHTML = "";
+
+for(let i = 0; i < panier.length; i++){
+
+liste.innerHTML += `
+<li>
+${panier[i].nom} - ${panier[i].prix} €
+
+<button onclick="retirer(${i})" class="btn btn-danger btn-sm">
+X
+</button>
+
+</li>
+`;
+
+}
+
+document.getElementById("total").innerHTML = total;
+
+}
+
+function retirer(i){
+
+total -= panier[i].prix;
+
+panier.splice(i,1);
+
+afficher();
+
+}
+
+function vider(){
+
+panier = [];
+total = 0;
+
+afficher();
+
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
